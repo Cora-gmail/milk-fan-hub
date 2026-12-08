@@ -1,5 +1,20 @@
 [
   {
+    "id": "7a52d6cf8d18",
+    "chart_code": "cos",
+    "chart_name": "合算シングル",
+    "date": "2026-12-07",
+    "rank": 18,
+    "status": "STAY",
+    "title": "ザッツ!超常",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://contents.oricon.co.jp/img/_parts/common/ph-noimage02.png",
+    "url": "https://www.oricon.co.jp/prof/643953/",
+    "label": "リリース日： 2026年10月26日",
+    "release_date": ""
+  },
+  {
     "id": "e6b2c8413d7f",
     "chart_code": "bj_hot100",
     "chart_name": "BJ Hot 100",
@@ -187,6 +202,21 @@
     "source": "billboard_japan"
   },
   {
+    "id": "029f07c9d666",
+    "chart_code": "cos",
+    "chart_name": "合算シングル",
+    "date": "2026-11-30",
+    "rank": 18,
+    "status": "DOWN",
+    "title": "ザッツ!超常",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://contents.oricon.co.jp/img/_parts/common/ph-noimage02.png",
+    "url": "https://www.oricon.co.jp/prof/643953/",
+    "label": "リリース日： 2026年10月26日",
+    "release_date": ""
+  },
+  {
     "id": "08b8bcbf204a",
     "chart_code": "bj_hot100",
     "chart_name": "BJ Hot 100",
@@ -355,6 +385,21 @@
     "label": "",
     "release_date": "",
     "source": "billboard_japan"
+  },
+  {
+    "id": "c25d3f5d5d8d",
+    "chart_code": "cos",
+    "chart_name": "合算シングル",
+    "date": "2026-11-23",
+    "rank": 12,
+    "status": "UP",
+    "title": "ザッツ!超常",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://contents.oricon.co.jp/img/_parts/common/ph-noimage02.png",
+    "url": "https://www.oricon.co.jp/prof/643953/",
+    "label": "リリース日： 2026年10月26日",
+    "release_date": ""
   },
   {
     "id": "9120d30cde92",
