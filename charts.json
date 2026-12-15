@@ -355,6 +355,21 @@
     "source": "billboard_japan"
   },
   {
+    "id": "4452e81203d1",
+    "chart_code": "st",
+    "chart_name": "ストリーミング",
+    "date": "2026-11-30",
+    "rank": 13,
+    "status": "UP",
+    "title": "爆裂愛してる",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "",
+    "url": "https://www.oricon.co.jp/prof/643953/",
+    "label": "配信開始日：2026年02月09日",
+    "release_date": ""
+  },
+  {
     "id": "029f07c9d666",
     "chart_code": "cos",
     "chart_name": "合算シングル",
@@ -538,6 +553,21 @@
     "label": "",
     "release_date": "",
     "source": "billboard_japan"
+  },
+  {
+    "id": "c056ce6a6232",
+    "chart_code": "cos",
+    "chart_name": "合算シングル",
+    "date": "2026-11-23",
+    "rank": 5,
+    "status": "STAY",
+    "title": "爆裂愛してる / 好きすぎて滅!",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://m.media-amazon.com/images/I/61lMBX4YjvL._SL160_.jpg",
+    "url": "https://www.oricon.co.jp/prof/643953/products/1557291/1/",
+    "label": "リリース日： 2026年02月18日",
+    "release_date": ""
   },
   {
     "id": "c25d3f5d5d8d",
