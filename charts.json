@@ -1,5 +1,20 @@
 [
   {
+    "id": "37ccf77faa2f",
+    "chart_code": "coa",
+    "chart_name": "合算アルバム",
+    "date": "2026-12-28",
+    "rank": 5,
+    "status": "UP",
+    "title": "LOVE ENG!NE",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://m.media-amazon.com/images/I/61o-5xOFCcL._SL160_.jpg",
+    "url": "https://www.oricon.co.jp/prof/643953/products/1574091/1/",
+    "label": "リリース日： 2026年09月16日",
+    "release_date": ""
+  },
+  {
     "id": "1771e07168b6",
     "chart_code": "bj_hot100",
     "chart_name": "BJ Hot 100",
@@ -289,6 +304,21 @@
     "source": "billboard_japan"
   },
   {
+    "id": "d4ca071e941d",
+    "chart_code": "coa",
+    "chart_name": "合算アルバム",
+    "date": "2026-12-21",
+    "rank": 12,
+    "status": "UP",
+    "title": "LOVE ENG!NE",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://m.media-amazon.com/images/I/61o-5xOFCcL._SL160_.jpg",
+    "url": "https://www.oricon.co.jp/prof/643953/products/1574091/1/",
+    "label": "リリース日： 2026年09月16日",
+    "release_date": ""
+  },
+  {
     "id": "0beb35fdaa17",
     "chart_code": "bj_hot100",
     "chart_name": "BJ Hot 100",
@@ -576,6 +606,21 @@
     "label": "",
     "release_date": "",
     "source": "billboard_japan"
+  },
+  {
+    "id": "af3b53c92542",
+    "chart_code": "coa",
+    "chart_name": "合算アルバム",
+    "date": "2026-12-14",
+    "rank": 20,
+    "status": "STAY",
+    "title": "LOVE ENG!NE",
+    "artist": "M!LK",
+    "member": "M!LK",
+    "image": "https://m.media-amazon.com/images/I/61o-5xOFCcL._SL160_.jpg",
+    "url": "https://www.oricon.co.jp/prof/643953/products/1574091/1/",
+    "label": "リリース日： 2026年09月16日",
+    "release_date": ""
   },
   {
     "id": "c0eb79e77a34",
